@@ -1,0 +1,8 @@
+OrderID,OrderDate,Region,Product,Category,Sales,Profit
+1001,2024-01-05,South,Phone,Electronics,15000,3000
+1002,2024-01-08,North,Laptop,Electronics,55000,8000
+1003,2024-02-10,East,Chair,Furniture,7000,1500
+1004,2024-02-12,West,Table,Furniture,12000,2500
+1005,2024-03-01,South,Printer,Electronics,18000,4000
+1006,2024-03-03,North,Phone,Electronics,14000,2800
+1007,2024-03-15,East,Desk,Furniture,22000,5000
